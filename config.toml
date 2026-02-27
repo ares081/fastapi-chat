@@ -1,0 +1,41 @@
+# ==========================================
+# 默认/公共配置 (作为底座)
+# ==========================================
+[default.app]
+project_name = "xxzp-chat"
+version = "0.1.0"
+description = "xxzp chat backend"
+
+debug = false
+
+[default.database]
+echo = false
+
+# ==========================================
+# Local 开发环境
+# ==========================================
+[local.app]
+debug = true
+
+[local.database]
+echo = true
+host = "mysql+aiomysql://ares:123456@localhost:3306/snd_user?charset=utf8mb4"
+
+# ==========================================
+# Dev 测试环境
+# ==========================================
+[dev.app]
+debug = true
+
+[dev.database]
+echo = true
+host = "mysql+aiomysql://ares:123456@localhost:3306/snd_user?charset=utf8mb4"
+
+# ==========================================
+# Prod 生产环境
+# ==========================================
+[prod.database]
+host = "mysql+aiomysql://ares:123456@localhost:3306/snd_user?charset=utf8mb4"
+
+
+
